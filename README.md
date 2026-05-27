@@ -1,10 +1,21 @@
-### `music`
-A shell function to quickly extract and download high-quality MP3 audio from YouTube Music. 80s sing-along.
+# Dotfiles
 
-**Key Features:**
-* **WSL Integration:** Automatically detects the Windows username via `cmd.exe` and routes the downloaded file directly to the Windows Desktop (seamlessly handles both standard and OneDrive folder structures).
-* **Cross-Platform Fallback:** If executed on a native Linux environment (or if the Windows Desktop path is unresolved), it defaults to saving the file in the current working directory.
-* **Playlist Prevention:** Forces single-video downloads, ignoring any playlist parameters included in the provided URL.
-**Usage:**
+My personal collection of dotfiles for a clean, fast, and productive Linux/WSL environment.
+
+---
+
+## 🎵 `music` — YouTube to MP3 Downloader
+
+A convenient shell function to **quickly download high-quality MP3 audio** from YouTube videos.
+
+### Key Features
+
+- **Smart WSL Support** — Automatically saves files to your **Windows Desktop** (handles both normal and OneDrive paths).
+- **Native Linux Fallback** — Saves to current directory if Windows path is not detected.
+- **Single Video Only** — Automatically removes playlist parameters from the URL.
+- **High Quality** — Uses the best available audio and converts to MP3.
+
+### Usage
+
 ```bash
-https://music.youtube.com/playlist?list=RDCLAK5uy_kmPuJ7R7b9mIaF6otQaKbtFl2x94n9FDw
+https://music.youtube.com/playlist?list=RDCLAK5uy_ms55UKAmQE5XAkphnhV1GPaWnd6fx_5Fc
